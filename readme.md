@@ -6,6 +6,10 @@ It is intended as a drop-in replacement PCB allowing you to transfer components 
 
 The goal of this project is preservation and repair: extending the usable life of classic compact Macintosh systems by replacing aging or damaged analog PCBs.
 
+<p align="center">
+  <img src="images/se1-scaled.jpg" alt="Macintosh SE / SE/30 Analog Board" width="600">
+</p>
+
 ---
 
 ## Disclaimer
